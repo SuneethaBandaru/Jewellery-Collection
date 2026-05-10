@@ -82,3 +82,6 @@ bash
 npm install
 npm run dev
 
+Git repo link : https://github.com/SuneethaBandaru/Jewellery-Collection
+
+Vercel live link :  https://jewellery-collection.vercel.app/
